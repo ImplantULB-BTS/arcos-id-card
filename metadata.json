@@ -1,0 +1,6 @@
+{
+  "name": "Arcos Skill Management — Employee Identity Management System",
+  "description": "Official Employee ID Card Application, status tracking, and HR Admin Master Database portal for Arcos Skill Management Pvt. Ltd. featuring CR80 300-DPI print layouts and 35×45 mm studio portrait processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F8FAFC;
+    color: #0F172A;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.cr80-card {
+  width: 234px;
+  height: 371px; /* Exact 54 x 85.6 mm CR80 vertical ratio */
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #cr80-print-stage,
+  #cr80-print-stage * {
+    visibility: visible !important;
+  }
+  #cr80-print-stage {
+    position: fixed;
+    left: 24px;
+    top: 24px;
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 24px !important;
+    background: white !important;
+  }
+  .cr80-card {
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}

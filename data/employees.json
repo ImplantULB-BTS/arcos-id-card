@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ARC-1001",
+    "name": "Aarav Kulkarni",
+    "principleEmployer": "Instakart Services Pvt. Ltd.",
+    "vendorId": "CSP-204",
+    "designation": "Senior Skill Coordinator",
+    "gender": "Male",
+    "dept": "Vocational Operations",
+    "doj": "12-01-2026",
+    "bloodGroup": "O+",
+    "mobile": "+91 98765 43210",
+    "emergency": "+91 91234 56789",
+    "cardGenerated": true,
+    "photoData": "/src/assets/images/portrait_aarav_kulkarni_1796748928278.jpg",
+    "updatedAt": "2026-01-12T09:00:00.000Z"
+  },
+  {
+    "id": "ARC-1002",
+    "name": "Sneha Deshmukh",
+    "principleEmployer": "Instakart Services Pvt. Ltd.",
+    "vendorId": "CSP-318",
+    "designation": "Corporate Placement Executive",
+    "gender": "Female",
+    "dept": "Enterprise Partnerships",
+    "doj": "03-03-2026",
+    "bloodGroup": "B+",
+    "mobile": "+91 98220 11455",
+    "emergency": "+91 98220 99887",
+    "cardGenerated": false,
+    "photoData": "/src/assets/images/portrait_sneha_deshmukh_1796748930350.jpg",
+    "updatedAt": "2026-03-03T09:00:00.000Z"
+  }
+]
